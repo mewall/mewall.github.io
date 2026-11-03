@@ -21,13 +21,18 @@
 title: Michael Wall Science
 email: mewall00@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  This page was stood up on
-  January 1, 2026. More information will be added over time.
-  Stay tuned!
-
+ A web page with information about Michael Wall's science
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://michaelwall.science" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  mewall
+
+# Navigation order
+header_pages:
+  - index.markdown
+  - publications.markdown
+  - software.markdown
+  - mentoring.markdown
+  - bio.markdown
 
 # Build settings
 theme: minima
