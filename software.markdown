@@ -82,8 +82,8 @@ Open-source software packages and libraries for structural biology, quantum mole
 ### Descriptions
 
 * **Lunus**: Software for diffuse X-ray scattering and macromolecular crystallography.
-* **BML (Basic Matrix Library)**: A common API for various matrix formats (dense, sparse, etc.) designed for high-performance quantum chemistry.
-* **PROGRESS**: Parallel Graph-based Electronic Structure Software for linear scaling quantum molecular dynamics.
+* **BML** (Basic Matrix Library): A common matrix math API for various formats (dense, sparse, etc.) designed for high-performance quantum chemistry.
+* **PROGRESS** (Parallel Graph-based Electronic Structure Software): A software library for developing distributed linear scaling quantum molecular dynamics simulation codes.
 * **GMV (Genome Majority Vote)**: A tool for improving gene start predictions using a consensus approach across multiple genomes.
-* **SVDMAN**: Singular Value Decomposition Microarray data ANalysis 
-* **SOESA**: Structure Optimization and Validation using Separations of Atoms
+* **SVDMAN** (Singular Value Decomposition Microarray data ANalysis): Methods to identify shared gene expression patterns and functionally related genes in microarray data. 
+* **SOESA** (Structure Optimization and Validation using Separations of Atoms): Distributions of atom pair distances in the Protein Data Bank, with software used to compute a score indicating how much a structure deviates from those distributions. 

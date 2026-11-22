@@ -27,7 +27,6 @@ Scientific Consultant
 * 2009–2015 — Executive Committee Member, Center for Nonlinear Studies
 * 2011–2012 — Deputy Director (acting), Center for Nonlinear Studies
 * 2022–present — Scientific Consultant
-* 2026–present — Guest Scientist, Los Alamos National Laboratory
 
 ### Honors & Awards
 
